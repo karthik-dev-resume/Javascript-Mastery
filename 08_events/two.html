@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Set timeout</title>
+  </head>
+  <body>
+    <h1>hello , to the world</h1>
+    <button id="stop">Stop</button>
+  </body>
+  <script>
+    //setTimeout is a built-in Web API provided to JavaScript that schedules code to run after a specified delay.
+    const printName = () => {
+      document.querySelector("h1").innerHTML = "hello , karthik";
+    };
+
+    // if you want to clear the interval before it is getting executed , ise clearTimeOut which needs an reference to clear timeout
+
+    const changeText = setTimeout(() => {
+      printName();
+    }, 2000);
+
+    document.querySelector("#stop").addEventListener("click", () => {
+      clearTimeout(changeText);
+      console.log("stopped");
+    });
+  </script>
+</html>

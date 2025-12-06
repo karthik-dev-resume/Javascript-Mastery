@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <title>create a new element in DOM</title>
+    <style>
+      .bg-color {
+        background-color: black;
+        color: white;
+      }
+    </style>
+  </head>
+  <body class="bg-color">
+    <div class="parent">
+      <div class="day">Monday</div>
+      <div class="day">Tuesday</div>
+      <div class="day">Wednesday</div>
+      <div class="day">Thrusday</div>
+    </div>
+  </body>
+  <script>
+    // const parent = document.querySelector(".parent");
+    // parent.children converts to html collections
+
+    // for (let index = 0; index < parent.children.length; index++) {
+    //   if (index == 2) {
+    //     parent.children[index].style.color = "red";
+    //   } else {
+    //     parent.children[index].style.color = "yellow";
+    //   }
+    // }
+    const parentDay = document.querySelector(".parent");
+    console.log("nodes", parentDay.childNodes);
+  </script>
+</html>
+
+<!-- document.querySelector(".item");     
+// returns the first element with class="item" -->
+
+<!-- document.querySelector(".item");     
+// returns the first element with class="item" -->
+
+<!-- const items = document.querySelectorAll(".item");
+console.log(items); // NodeList of all elements with class="item" -->

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <title>create a new element in DOM</title>
+    <style>
+      .bg-color {
+        background-color: black;
+        color: white;
+      }
+    </style>
+    <script src="./script.js" defer></script>
+  </head>
+  <body class="bg-color">
+    <script>
+      const div = document.createElement("div");
+      div.id = Math.random() * 10 + 1;
+      div.className = "text-name";
+      div.setAttribute("title", "generated title");
+      div.style.backgroundColor = "red";
+      div.style.padding = "12px";
+      div.borderRadius = "8px";
+      const text = document.createTextNode("hello world");
+      div.appendChild(text);
+      document.body.appendChild(div);
+
+      //     const generateText = (data) => {
+      //   const div = document.createElement("div");
+      //   div.id = Math.random() * 10 + 1;
+      //   div.className = data.className;
+      //   div.setAttribute("title", data.title);
+      //   div.style.backgroundColor = data.bgColor;
+      //   div.style.padding = data.padding;
+      //   const getClass2 = document.getElementsByClassName("title-2-class");
+      //     console.log('dddddd', getClass2)
+      //   if (getClass2.length > 0) {
+      //     getClass2[0].style.backgroundColor = "green";
+      //   }
+
+      //   div.borderRadius = data.radius;
+      //   div.style.marginTop = data.marginTop;
+      //   const text = document.createTextNode(data.textName);
+      //   div.appendChild(text);
+      //   document.body.appendChild(div);
+      // };
+
+      // for (let i = 0; i < 10; i++) {
+      //   const data = {
+      //     bgColor: "red",
+      //     padding: "12px",
+      //     radius: "8px",
+      //     textName: `${i}-user`,
+      //     marginTop: i != 0 && "10px",
+      //     title: `title-${i}-user`,
+      //     className: `title-${i}-class`,
+      //   };
+      //   generateText(data);
+      // }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Set timeout</title>
+  </head>
+  <body>
+    <h1>hello , to the worldd</h1>
+
+    <button id="stop">Stop</button>
+    <button id="start">Start</button>
+  </body>
+  <script>
+    let intervalSequence;
+    // setTimeout is a built-in Web API provided to JavaScript that runs code after a specified delay.
+    // There is a 3rd parameter which can be used to pass arguments to the function.
+    const tiggerSequence = () => {
+      intervalSequence = setInterval(() => {
+        console.log("hiii", Date.now());
+      }, 300);
+    };
+
+    document.querySelector("#start").addEventListener("click", () => {
+      tiggerSequence();
+    });
+
+    document.querySelector("#stop").addEventListener("click", () => {
+      clearInterval(intervalSequence); // ✅ Correct function to stop setInterval
+    });
+  </script>
+</html>

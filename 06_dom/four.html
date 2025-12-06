@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>dom deletion</title>
+    <style>
+      .body {
+        background-color: "black";
+        color: "white";
+      }
+    </style>
+  </head>
+  <body class="body" style="background-color: rgb(22, 21, 21); color: white">
+    <ul class="language">
+      <li>Javascript</li>
+    </ul>
+  </body>
+  <script>
+    const addName = (language) => {
+      const li = document.createElement("li");
+      li.appendChild(document.createTextNode(language));
+      document.querySelector(".language").appendChild(li); // optimized method rather than using inner html
+    };
+
+    addName("hindi");
+    addName("english");
+    addName("kannaada");
+
+    const secondElement = document.querySelector("li:nth-child(2)");
+    // secondElement.outerHTML = "<li>tamil</>";
+    const li = document.createElement("li");
+    li.appendChild(document.createTextNode("marati"));
+    secondElement.replaceWith(li); // replacing
+    // secondElement.appendChild.li;
+    console.log("secondElement", secondElement);
+
+    // secondElement.remove();
+
+    // const myLang = ["javascript", "python", "c++", "ruby"];
+
+    // for (let index = 0; index < myLang.length; index++) {
+    //   const element = myLang[index];
+    //   addName(element);
+    // }
+    // const allItems = document.querySelectorAll(".language li");
+    // console.log("allItems", allItems);
+
+    // allItems.forEach((li) => {
+    //   if (li.innerText === "ruby") {
+    //     li.innerText = "ruby (edited)";
+    //   }
+    // });
+  </script>
+</html>

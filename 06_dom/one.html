@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>DOM manipulation</title>
+    <style>
+      .bg-black {
+        background-color: black;
+        color: white;
+      }
+    </style>
+  </head>
+  <body class="bg-black">
+    <div>
+      <h1 id="text-main" class="heading">
+        javascript dom learing<span style="color: brown">with me</span>
+      </h1>
+      <h2>hiii how are you</h2>
+      <h2>i am fine</h2>
+      <h2>thanks you</h2>
+      <p>ddddddd</p>
+
+      <ul>
+        <li class="ist">list 1</li>
+        <li class="ist">list 2</lil>
+        <li class="ist">list 3</li>
+      </ul>
+    </div>
+  </body>
+</html>
+
+<!-- The browser takes your HTML file, parses it, and converts it into a
+JavaScript-accessible tree structure called the DOM. DOM = Document Object Model
+It is a tree-like representation of your HTML document that the browser creates.
+JavaScript can use the DOM to read, change, add, or remove elements on the page.
+
+class is termed as attribute
+
+
+if you want to get the access of each id 
+
+document.getElementById('text-main').innerHTML="<div>heklooo</div>"
+
+to get attirubute of select id 
+
+document.getElementById('text-main').getAttribute('class')
+
+to set attriubute of selected id 
+
+document.getElementById('text-main').setAttribute('class', 'best')
+
+stying through DOM manipulation 
+
+const title = document.getElementById('text-main')
+title.style.backgroundColor='red'
+title.style.padding='10px'
+
+title.textContent -- displays everything 
+title.innertEXT - DISPALYS WHAT IS REQURED TO DOW IN DOM
+title.innerHTML -- displays everything 
+
+
+query selectors
+const data = document.querySelector('h2')
+const data = document.querySelectorAll('h2') -m > gives nodelist -> using forEach we can change the color of all nodes 
+
+
+nodelist is retrived when you do querySelector all 
+html collection you do when you do const allTheclassname = document.getElementsByClassName('ist')
+
+
+
+
+
+
+
+
+
+-->
