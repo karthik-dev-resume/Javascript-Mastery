@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div>
+      <h1>hello user from the github <span id="user_name"></span></h1>
+    </div>
+  </body>
+  <script>
+    const apiUrl = "https://api.github.com/users/karthik-dev-resume";
+    const xhr = new XMLHttpRequest();
+    xhr.open("GET", apiUrl);
+    xhr.onreadystatechange = function () {
+      if (xhr.readyState === 4) {
+        const data = JSON.parse(this.responseText);
+        console.log("https://api.github.com/users/karthik-dev-resume", data);
+        document.getElementById("user_name").innerHTML = data?.login;
+      }
+    };
+    xhr.send();
+  </script>
+</html>
+
+<!-- Set the API URL → Points to the GitHub user API.
+
+Create XMLHttpRequest → Used to send a GET request.
+
+Open the request → Prepares the request to the API.
+
+Listen for state changes → Runs code when response arrives.
+
+Check readyState === 4 → Means request is completed.
+
+Parse JSON → Converts API response into a JS object.
+
+Update DOM → Inserts the GitHub username into the <span> element.
+
+Send the request → Actually triggers the API call. -->
